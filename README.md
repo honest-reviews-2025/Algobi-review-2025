@@ -1,10 +1,7 @@
-````markdown
-# Algobi Forex Broker Review (2025)
+Algobi Forex Broker Review (2025)
 _A transparent look at features, pricing, and real-world performance_
 
----
-
-## 📌 Quick Snapshot
+📌 Quick Snapshot
 
 |                    | **Algobi**                                  |
 |--------------------|---------------------------------------------|
@@ -18,7 +15,6 @@ _A transparent look at features, pricing, and real-world performance_
 | **Withdrawal Speed** | Same-day e-wallet · 1-2 days bank wire    |
 | **Education**      | Algobi Academy · weekly webinars            |
 
----
 
 ## 1. Regulation & Security ✅
 
@@ -27,7 +23,6 @@ _A transparent look at features, pricing, and real-world performance_
 - **Negative-balance protection** for all retail accounts  
 - Annual third-party audits, plus daily margin report transparency.
 
----
 
 ## 2. Account Tiers 🥇
 
@@ -40,7 +35,6 @@ _A transparent look at features, pricing, and real-world performance_
 
 **Tip →** You can upgrade automatically once your equity hits the next tier threshold—no new login required.
 
----
 
 ## 3. Platform Experience 🖥️📱
 
@@ -68,7 +62,6 @@ Average execution latency: **46 ms** (London server ping).
 
 _No inactivity, withdrawal, or “profit” fees._
 
----
 
 ## 5. Deposits & Withdrawals ⚡
 
@@ -77,11 +70,9 @@ Visa / Mastercard   → Instant in, <24 h out
 Skrill / Neteller   → Instant in, ~6 h out
 SEPA Bank Wire      → 1–2 days in/out
 USDT (TRC-20)       → 10 min in, <2 h out
-````
 
 > My last Skrill payout (📅 May 12 2025): **Requested 09:14, landed 12:31** — zero fees deducted.
 
----
 
 ## 6. Trading Tools & Education 🎓
 
@@ -90,7 +81,6 @@ USDT (TRC-20)       → 10 min in, <2 h out
 * **Economic-calendar alerts** push to app
 * **AI Trade Journal** (beta) summarizes strengths/weaknesses monthly.
 
----
 
 ## 7. Real-Money Performance (Author’s Stats) 📊
 
