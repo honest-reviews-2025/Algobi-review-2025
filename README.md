@@ -1,5 +1,5 @@
-Algobi Forex Broker Review (2025)
-_A transparent look at features, pricing, and real-world performance_
+**Algobi Forex Broker Review (2025)
+_A transparent look at features, pricing, and real-world performance_**
 
 📌 Quick Algobi Features OverView
 
