@@ -1,7 +1,7 @@
 Algobi Forex Broker Review (2025)
 _A transparent look at features, pricing, and real-world performance_
 
-📌 Quick Snapshot
+📌 Quick Algobi Features OverView
 
 |                    | **Algobi**                                  |
 |--------------------|---------------------------------------------|
@@ -120,9 +120,9 @@ Algobi blends **tier-1 trust** with **trader-centric tech**—TradingView charts
 
 ### Useful Links
 
-* [Open Algobi Demo](#)
-* [Fee Schedule](#)
-* [Regulatory Disclosures](#)
+* [Open Algobi Demo](https://www.algobi.com/en/)
+* [Fee Schedule](https://www.algobi.com/en/)
+* [Regulatory Disclosures](https://www.algobi.com/en/)
 
 ---
 
