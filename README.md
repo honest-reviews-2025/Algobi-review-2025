@@ -15,6 +15,7 @@ _A transparent look at features, pricing, and real-world performance_
 | **Withdrawal Speed** | Same-day e-wallet · 1-2 days bank wire    |
 | **Education**      | Algobi Academy · weekly webinars            |
 
+![Algobi Logo]()
 
 ## 1. Regulation & Security ✅
 
